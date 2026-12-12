@@ -1,6 +1,7 @@
 :root {
-	--font-size: 16px
-	font-size: var(var(--font-size));
+	--font-size: 16px;
+	--def-container: min(1200px, 100% - 30px);
+	font-size: var(--font-size);
 }
 
 body {
@@ -32,7 +33,7 @@ body {
 }
 
 .main-sect__container {
-	width: min(1200px, 100% - 30px);
+	width: var(--def-container);
 	margin-inline: auto;
 	display: flex;
 	align-items: center;
@@ -48,5 +49,35 @@ body {
 .box--orange {
 	--dw: 150px;
 	background-color: rgb(255, 145, 0);
+}
+/* ============================================================================== */
+.about-sect {
+	padding: 30px 0;
+	font-size: 24px;
+	font-weight: bold;
+}
+.about-sect__container {
+	display: grid;
+	grid-template-columns: 300px 1fr;
+	align-items: start;
+	grid-gap: 30px;
+	width: var(--def-container);
+	margin-inline: auto;
+}
+.about-sect__aside {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100px;
+	background-color: rgb(204, 201, 201);
+	border: 2px solid #000;
+}
+.about-sect__content {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	border: 2px solid #000;
+	height: 400px;
+	background-color: #8be3fe;
 }
 /* ============================================================================== */
