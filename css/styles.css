@@ -69,6 +69,8 @@ body {
 	margin-inline: auto;
 }
 .about-sect__aside {
+	position: sticky;
+	top: 10px;
 	display: flex;
 	justify-content: center;
 	align-items: center;
