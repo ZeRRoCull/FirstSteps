@@ -1,0 +1,10 @@
+:root {
+	--font-size: 16px
+	font-size: var(var(--font-size));
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	font-family: Arial, Helvetica, sans-serif;
+}
