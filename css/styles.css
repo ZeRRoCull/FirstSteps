@@ -55,6 +55,16 @@ body {
 	background-color: rgb(255, 145, 0);
 }
 /* ============================================================================== */
+.main-header {
+	margin-bottom: 20px;
+}
+.main-header__container {
+	width: var(--def-container);
+	margin-inline: auto;
+	height: 100px;
+	border: 2px solid #d190ff;
+}
+/* ============================================================================== */
 .about-sect {
 	padding: 30px 0;
 	font-size: 24px;
