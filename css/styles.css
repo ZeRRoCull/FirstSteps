@@ -59,10 +59,17 @@ body {
 	margin-bottom: 20px;
 }
 .main-header__container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	font-weight: 500;
+	font-size: 20px;
 	width: var(--def-container);
 	margin-inline: auto;
 	height: 100px;
-	border: 2px solid #d190ff;
+	border: 2px solid #000;
+	background-color: #d190ff;
 }
 /* ============================================================================== */
 .about-sect {
@@ -118,5 +125,22 @@ body {
 .contact-sect__container {
 	width: var(--def-container);
 	margin-inline: auto;
+}
+/* ============================================================================== */
+.main-footer {
+	padding: 30px 0 20px;
+	color: #fff;
+	font-size: 20px;
+	font-weight: 500;
+	background-color: #111111;
+}
+.main-footer__container {
+	width: var(--def-container);
+	margin-inline: auto;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	height: 400px;
 }
 /* ============================================================================== */
