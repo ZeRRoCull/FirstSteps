@@ -125,6 +125,46 @@ body {
 .contact-sect__container {
 	width: var(--def-container);
 	margin-inline: auto;
+	display: grid;
+	grid-template-columns: 250px 1fr;
+	grid-gap: var(--main-gap, 30px);
+}
+.contact-sect__img {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-weight: 500;
+	border: 2px solid #000;
+	aspect-ratio: 1 / 1;
+	background-color: rgb(169, 76, 255);
+}
+.contact-sect__content {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+}
+.contact-sect__text {
+	line-height: 1.5;
+}
+.contact-sect__text *+* {
+	margin-top: 1em;
+}
+.contact-sect__items {
+	grid-column: 1 / -1;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	grid-auto-rows: auto;
+	grid-gap: 15px;
+}
+.contact-sect__item {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-weight: 500;
+	font-size: 1rem;
+	border: 2px solid #000;
+	background-color: #ecf756;
+	min-height: 100px;
 }
 /* ============================================================================== */
 .main-footer {
