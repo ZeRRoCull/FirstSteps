@@ -23,4 +23,9 @@ body {
 	background-color: rgb(21, 158, 208);
 	border-radius: 10px;
 }
+
+.box--orange {
+	--dw: 150px;
+	background-color: rgb(255, 145, 0);
+}
 /* ============================================================================== */
